@@ -1,3 +1,3 @@
 # invitation 
  
-An invitation website. 
+Interactive digital Nikah & Valima invitation
