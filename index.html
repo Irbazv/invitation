@@ -151,6 +151,7 @@ body.opened .skyline .draw path.d3{animation-delay:1.3s}
   display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.4)}
 .merge-emblem .heart-ring svg{width:26px;height:26px;fill:var(--maroon)}
 .couple-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:42px;perspective:1200px}
+.couple-grid>*,.events-grid>*,.rsvp-grid>*{min-width:0}
 .tilt{transform-style:preserve-3d;transition:transform .25s ease;border-radius:18px}
 .code-card{background:var(--codebg);border:1px solid #54402a;border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 .code-head{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#241a12;border-bottom:1px solid #54402a}
@@ -238,7 +239,9 @@ body.opened .skyline .draw path.d3{animation-delay:1.3s}
 .phone-row a:hover{background:rgba(217,180,91,.18)}
 .form-card{background:var(--paper);border:2px solid var(--gold);border-radius:18px;padding:36px 32px;box-shadow:var(--shadow)}
 .form-card h3{color:var(--maroon);font-size:1.5rem;text-align:center}
-.form-card .fsub{text-align:center;font-size:.85rem;color:#7a5b33;font-weight:300;margin:6px 0 22px}
+.form-card .fsub{text-align:center;font-size:.85rem;color:#7a5b33;font-weight:300;margin:6px 0 18px}
+.dua-line{text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.02rem;line-height:1.55;color:var(--maroon);margin:0 0 20px;padding:0 10px}
+.dua-line .who{color:var(--bronze);font-style:normal;font-family:'Poppins',sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-top:6px}
 .field{margin-bottom:16px}
 .field label{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#8a6c3f;font-weight:600;margin-bottom:7px}
 .field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:.95rem;color:var(--ink);
@@ -282,6 +285,70 @@ footer .f-credit{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#
   .form-row{grid-template-columns:1fr}
   .hero-arch{padding:40px 14px 28px}
   .tape-hide{display:none}
+}
+/* ---------- Phones ---------- */
+@media (max-width:600px){
+  section{padding:56px 0}
+  .wrap{padding:0 16px}
+  #hero{padding:44px 14px 0;min-height:auto}
+  .hero-arch{padding:38px 16px 28px;border-radius:170px 170px 18px 18px}
+  .names .n1,.names .n2{font-size:clamp(2rem,10.5vw,2.6rem)}
+  .names .amp{font-size:1.5rem}
+  .hero-sub{font-size:1.05rem}
+  .date-pill{font-size:.82rem;padding:10px 16px;gap:4px 10px;line-height:1.5}
+  .hero-btns{flex-direction:column;align-items:center;width:100%}
+  .hero-btns .btn,.cd-btns .btn{width:min(100%,340px);justify-content:center;min-height:48px}
+  .float-sym{display:none}
+  .skyline{margin-top:28px}
+  .skyline text{display:none}
+  .bismillah-trans{letter-spacing:.14em;font-size:.62rem;padding:0 8px}
+  .paper-card{padding:38px 20px 32px}
+  .paper-card .host{font-size:1.85rem}
+  .paper-card .big-name{font-size:clamp(1.65rem,8.4vw,2.1rem)}
+  .sec-title{font-size:1.65rem}
+  .code-body{font-size:.8rem;line-height:1.75;padding:16px 14px 4px;min-width:0}
+  .code-body pre{white-space:pre-wrap;overflow-wrap:anywhere}
+  .terminal{font-size:.76rem;padding:12px 14px 16px}
+  .card-caption{padding:0 14px 18px;font-size:.85rem}
+  .code-head .tab{font-size:.72rem}
+  .code-card,.maroon-card{min-width:0}
+  .maroon-head{font-size:.62rem;padding:12px 14px}
+  .maroon-body{padding:14px 14px 2px}
+  .maroon-body svg{min-width:0}
+  .maroon-info{padding:12px 14px 2px;font-size:.85rem;line-height:1.65}
+  .maroon-info .row{flex-direction:column;gap:1px;padding:5px 0}
+  .maroon-info .k{min-width:0;padding-top:0}
+  .title-block{grid-template-columns:1.25fr 1fr;font-size:.66rem;margin:14px 0 16px}
+  .title-block div{padding:7px 8px}
+  .title-block div:nth-child(3){grid-column:1/-1;border-right:0;border-top:1px solid #ecd3a0}
+  .cd-grid{flex-wrap:nowrap;gap:8px}
+  .cd-box{flex:1 1 0;width:auto;min-width:0;padding:16px 2px 11px;border-radius:14px}
+  .cd-box .num{font-size:clamp(1.3rem,6.5vw,1.6rem)}
+  .cd-box .lab{font-size:.55rem;letter-spacing:.16em}
+  .measure .dim-label{font-size:.62rem;letter-spacing:.18em}
+  .cd-btns{flex-direction:column;align-items:center}
+  .event-card{padding:40px 20px 30px}
+  .event-card h3{font-size:1.7rem}
+  .event-btns .btn{flex:1 1 140px;justify-content:center;min-height:46px}
+  .contact-card,.form-card{padding:30px 20px}
+  .contact-card .host{font-size:1.85rem}
+  .form-card h3{font-size:1.35rem}
+  .field input,.field select,.field textarea{font-size:16px}
+  .phone-row a{font-size:.78rem;padding:9px 12px}
+  footer .f-names{font-size:clamp(1.8rem,9vw,2.4rem)}
+  .sticky-bar{width:96vw;bottom:8px;padding:7px;gap:6px}
+  .sticky-bar a,.sticky-bar button{font-size:.78rem;padding:11px 2px;white-space:nowrap;min-height:44px;display:flex;align-items:center;justify-content:center}
+  #opener .seal-card{padding:36px 20px 30px}
+  #opener .seal{width:96px;height:96px}
+  #opener .seal .script{font-size:2rem}
+  #opener .mini-names{font-size:1.15rem;line-height:1.35}
+  #opener h2{font-size:1.7rem}
+  .open-btn{width:100%;max-width:280px;min-height:48px}
+  body{padding-bottom:84px}
+}
+@media (max-width:360px){
+  .sticky-bar a,.sticky-bar button{font-size:.72rem}
+  .cd-box .lab{letter-spacing:.1em}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
@@ -508,7 +575,7 @@ footer .f-credit{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#
         <div class="event-icon" aria-hidden="true">
           <svg viewBox="0 0 64 64"><path d="M14 52V26c0-8 9-11 18-20 9 9 18 12 18 20v26"/><path d="M8 52h48M26 52V40c0-3.4 2.7-5 6-5s6 1.6 6 5v12"/><path d="M32 14v-4"/><path d="M20 34h3M41 34h3"/></svg>
         </div>
-        <h3 class="serif e-name2">Nikah &amp; Valima</h3>
+        <h3 class="serif e-name2">Valima</h3>
         <p class="when">On the same day<br>Lunch after Zohar Namaz</p>
         <div class="time">Sunday · 17 Jan 2027</div>
         <p class="venue">Rangalaya Wedding Hall<small>No. 19, M.C. Road, Ambur</small></p>
@@ -545,6 +612,7 @@ footer .f-credit{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#
       <form class="form-card reveal" id="rsvpForm">
         <h3 class="serif">Will you join us?</h3>
         <p class="fsub">Fill this in and send your RSVP to the host on WhatsApp with one tap.</p>
+        <p class="dua-line">"May God bless you, pour blessings on you, and bring you two together in good things."<span class="who">— for Kubra &amp; Aarif</span></p>
         <div class="field">
           <label for="fName">Your name *</label>
           <input id="fName" type="text" placeholder="e.g. Abdul Rahman" required>
@@ -553,7 +621,7 @@ footer .f-credit{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#
           <div class="field">
             <label for="fAttend">Attending?</label>
             <select id="fAttend">
-              <option>Joyfully Accepts ♥</option>
+              <option>InshaAllah, Joyfully Accepts ♥</option>
               <option>Regretfully Declines</option>
             </select>
           </div>
@@ -566,7 +634,7 @@ footer .f-credit{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#
         </div>
         <div class="field">
           <label for="fMsg">Your wishes for the couple (optional)</label>
-          <textarea id="fMsg" placeholder="Write a dua / message for Katheejathul Kubra & Mohammed Aarif…"></textarea>
+          <textarea id="fMsg" placeholder="Write a dua for Kubra & Aarif…"></textarea>
         </div>
         <button class="btn btn-maroon" type="submit">Send RSVP via WhatsApp</button>
         <p class="form-note">Opens WhatsApp with your RSVP pre-filled — just press send.</p>
@@ -771,5 +839,5 @@ document.getElementById('shareBtn').addEventListener('click', async function () 
 });
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72307fadb137f9d',t:'MTc5ODY1NDUzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72307fadb137f9d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
